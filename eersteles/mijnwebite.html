@@ -1,0 +1,250 @@
+<html>
+from pathlib import Path
+
+html = r'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WONKA — Candy Factory</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Fredoka:wght@500;700&display=swap');
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Fredoka,Arial,sans-serif;
+  background:#12051f;
+  color:white;
+}
+nav{
+  position:fixed;
+  z-index:10;
+  width:100%;
+  top:0;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(18,5,31,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:2px solid #f5c542;
+}
+.logo{
+  font-family:'Baloo 2';
+  font-size:30px;
+  color:#f5c542;
+  text-shadow:3px 3px #e92f87;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:22px;
+  font-weight:bold;
+}
+nav a:hover{color:#f5c542}
+
+.hero{
+  min-height:100vh;
+  padding:130px 7% 70px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at 15% 20%,#ff3d8d,transparent 25%),
+    radial-gradient(circle at 85% 30%,#21d4fd,transparent 25%),
+    radial-gradient(circle at 50% 100%,#f5c542,transparent 25%),
+    linear-gradient(135deg,#32105c,#15052b);
+}
+.hero-inner{max-width:1000px}
+.tag{
+  display:inline-block;
+  padding:8px 18px;
+  border-radius:30px;
+  background:#f5c542;
+  color:#260632;
+  font-weight:bold;
+  transform:rotate(-3deg);
+}
+h1{
+  font-family:'Baloo 2';
+  font-size:clamp(80px,15vw,180px);
+  line-height:.75;
+  margin:28px 0;
+  color:#f5c542;
+  text-shadow:8px 8px #e92f87,16px 16px #18c8df;
+}
+.hero p{
+  max-width:700px;
+  margin:auto;
+  font-size:20px;
+  line-height:1.6;
+}
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:15px 28px;
+  border-radius:30px;
+  background:#fff;
+  color:#32105c;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:7px 7px #18c8df;
+}
+section{padding:100px 7%}
+.about{
+  background:#fff0b8;
+  color:#32105c;
+}
+.title{
+  font-family:'Baloo 2';
+  font-size:60px;
+  margin:0 0 30px;
+  color:#8a2be2;
+}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.about p{font-size:19px;line-height:1.8}
+
+.wonka-card{
+  background:#210936;
+  padding:20px;
+  border-radius:30px;
+  border:6px solid #f5c542;
+  transform:rotate(2deg);
+  box-shadow:12px 12px #e92f87;
+}
+.wonka-card img{
+  width:100%;
+  display:block;
+  border-radius:20px;
+  min-height:360px;
+  object-fit:cover;
+}
+.caption{
+  padding:15px 5px 5px;
+  color:#f5c542;
+  font-family:'Baloo 2';
+  font-size:25px;
+}
+
+.factory{
+  background:linear-gradient(#19082b,#09030e);
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+.card{
+  padding:30px;
+  min-height:220px;
+  border-radius:28px;
+  border:3px solid white;
+}
+.card:nth-child(1){background:#e92f87}
+.card:nth-child(2){background:#7024bd}
+.card:nth-child(3){background:#0b9db6}
+.card h3{
+  font-family:'Baloo 2';
+  font-size:35px;
+  margin:0 0 10px;
+}
+.card p{line-height:1.6}
+
+footer{
+  padding:35px;
+  text-align:center;
+  color:#bba8c7;
+  background:#08030d;
+}
+
+@media(max-width:750px){
+  .about-grid,.cards{grid-template-columns:1fr}
+  nav a{font-size:12px;margin-left:8px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">🍫 WONKA</div>
+  <div>
+    <a href="#wonka">WONKA</a>
+    <a href="#factory">FACTORY</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="tag">WELCOME TO THE CHOCOLATE FACTORY</div>
+    <h1>WONKA</h1>
+    <p>
+      Step into a strange, colorful chocolate world filled with candy,
+      imagination, mysterious rooms and pure Wonka-style chaos.
+    </p>
+    <a class="btn" href="#wonka">MEET WONKA ↓</a>
+  </div>
+</section>
+
+<section class="about" id="wonka">
+  <div class="about-grid">
+    <div>
+      <h2 class="title">MEET THE CHOCOLATE MAKER</h2>
+      <p>
+        A playful fan-made page inspired by the magical chocolate-factory
+        aesthetic of Willy Wonka. The design uses bold candy colors,
+        giant typography and a theatrical factory feeling.
+      </p>
+      <p><strong>Want to use a specific official/movie picture?</strong>
+      Replace the image below with an image you have permission to use.</p>
+    </div>
+
+    <div class="wonka-card">
+      <!-- Replace "wonka.jpg" with your own licensed image -->
+      <img src="wonka.jpg" alt="Willy Wonka">
+      <div class="caption">THE MAN. THE HAT. THE CHOCOLATE. 🎩🍫</div>
+    </div>
+  </div>
+</section>
+
+<section class="factory" id="factory">
+  <h2 class="title" style="color:#f5c542">THE FACTORY</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🍫 CHOCOLATE</h3>
+      <p>Rivers of chocolate, giant candy creations and impossible flavors.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎩 WONKA</h3>
+      <p>A mysterious host with a huge imagination and a very strange factory.</p>
+    </div>
+
+    <div class="card">
+      <h3>🍬 CANDY</h3>
+      <p>Bright colors, ridiculous sweets and surprises around every corner.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  FAN-MADE WONKA-INSPIRED WEBSITE • NOT AN OFFICIAL WILLY WONKA SITE
+</footer>
+
+</body>
+</html>
+'''
+
+path = Path("/mnt/data/wonka_website.html")
+path.write_text(html, encoding="utf-8")
+print(f"[Download the HTML file](sandbox:{path})")
+
+</html>
