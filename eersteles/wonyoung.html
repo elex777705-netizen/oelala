@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WONYOUNG ♡ PINK WORLD</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #fff5fa;
+  color: #a64d78;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 18px 6%;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ffd6e9;
+}
+
+.logo {
+  font-family: 'Playfair Display';
+  font-size: 25px;
+  color: #f08bb8;
+}
+
+nav a {
+  text-decoration: none;
+  color: #bd6790;
+  margin-left: 18px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #ff83b7;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 130px 7% 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    radial-gradient(circle at 20% 20%, #ffd1e7, transparent 35%),
+    radial-gradient(circle at 80% 80%, #ffc0dc, transparent 35%),
+    linear-gradient(135deg,#fff7fb,#ffe1ef);
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.tag {
+  display: inline-block;
+  background: white;
+  padding: 10px 24px;
+  border-radius: 30px;
+  color: #e783b1;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  font-family: 'Playfair Display';
+  font-size: clamp(65px,12vw,130px);
+  color: #f28bb9;
+  text-shadow: 4px 5px white;
+  margin: 25px 0;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #a85e80;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 32px;
+  border-radius: 30px;
+  background: #f59bc2;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 7px 20px #f8c3dc;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  background: #ed79ac;
+}
+
+section {
+  padding: 100px 7%;
+}
+
+.title {
+  font-family: 'Playfair Display';
+  font-size: 48px;
+  text-align: center;
+  color: #e989b4;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 45px;
+  color: #bb7897;
+}
+
+.about {
+  background: white;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about-text {
+  font-size: 17px;
+  line-height: 2;
+}
+
+.photo-card {
+  background: #fff0f7;
+  padding: 15px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #f7d8e7;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.caption {
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  color: #df82ad;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 25px;
+  padding: 18px;
+  box-shadow: 0 7px 25px #f5d9e7;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.card h3 {
+  font-family: 'Playfair Display';
+  font-size: 23px;
+  color: #e887b1;
+  margin: 15px 0 8px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.outfits {
+  background: #ffeaf3;
+}
+
+.beauty {
+  background: white;
+}
+
+.skincare {
+  background: #fff0f7;
+}
+
+footer {
+  padding: 40px;
+  text-align: center;
+  background: #f6a8c9;
+  color: white;
+  line-height: 2;
+}
+
+@media(max-width:750px) {
+  .about-grid,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    padding: 14px 4%;
+  }
+
+  nav a {
+    margin-left: 7px;
+    font-size: 10px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">♡ WONYOUNG</div>
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#beauty">BEAUTY</a>
+    <a href="#skincare">SKINCARE</a>
+    <a href="#outfits">OUTFITS</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">♡ THE PINK PRINCESS WORLD ♡</div>
+
+    <h1>WONYOUNG</h1>
+
+    <p>
+      Welcome to a dreamy pink world inspired by
+      Jang Wonyoung from IVE. Discover beauty,
+      fashion, skincare and all things pink!
+    </p>
+
+    <a href="#about" class="btn">EXPLORE MY WORLD ♡</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="title">♡ MEET WONYOUNG ♡</h2>
+  <p class="subtitle">A little pink corner dedicated to Wonyoung</p>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <h2>JANG WONYOUNG 🎀</h2>
+
+      <p>
+        Welcome to the Wonyoung pink fan world!
+        This is a little fan website inspired by
+        Wonyoung's fashion, beauty and elegant aesthetic.
+      </p>
+
+      <p>
+        Explore pretty outfits, glossy lips,
+        skincare inspiration and lovely pink vibes.
+      </p>
+
+      <p>♡ Stay pretty, stay confident! ♡</p>
+    </div>
+
+    <div class="photo-card">
+      <img src="wonyoung-main.jpg" alt="Wonyoung">
+      <div class="caption">
+        OUR PINK PRINCESS ♡
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="beauty" id="beauty">
+  <h2 class="title">♡ BEAUTY ROOM ♡</h2>
+  <p class="subtitle">Lip gloss, makeup and pretty things</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="lipgloss.jpg" alt="Pink lip gloss">
+      <h3>💗 Lip Gloss</h3>
+      <p>
+        Glossy pink lips, shiny finishes
+        and cute beauty inspiration.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="makeup.jpg" alt="Pink makeup">
+      <h3>🎀 Makeup</h3>
+      <p>
+        Soft pink makeup looks and
+        pretty everyday inspiration.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="beauty.jpg" alt="Beauty products">
+      <h3>✨ Beauty Favourites</h3>
+      <p>
+        Discover dreamy beauty products
+        and cute pink essentials.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="skincare" id="skincare">
+  <h2 class="title">♡ SKINCARE DIARY ♡</h2>
+  <p class="subtitle">Your little self-care corner</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="cleanser.jpg" alt="Cleanser">
+      <h3>🫧 Cleanser</h3>
+      <p>A gentle cleansing step for your routine.</p>
+    </div>
+
+    <div class="card">
+      <img src="moisturizer.jpg" alt="Moisturizer">
+      <h3>🌸 Moisturizer</h3>
+      <p>A lovely hydration step for your skin.</p>
+    </div>
+
+    <div class="card">
+      <img src="sunscreen.jpg" alt="Sunscreen">
+      <h3>☀️ SPF</h3>
+      <p>Sun protection is an important daily step.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="outfits" id="outfits">
+  <h2 class="title">♡ OUTFIT COLLECTION ♡</h2>
+  <p class="subtitle">Fashion inspiration for every occasion</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="outfit1.jpg" alt="Pink outfit">
+      <h3>🎀 Pink Princess</h3>
+      <p>Soft pink outfits and cute accessories.</p>
+    </div>
+
+    <div class="card">
+      <img src="outfit2.jpg" alt="Casual outfit">
+      <h3>♡ Casual Girl</h3>
+      <p>Everyday outfits with a chic aesthetic.</p>
+    </div>
+
+    <div class="card">
+      <img src="outfit3.jpg" alt="Elegant outfit">
+      <h3>✨ Elegant Look</h3>
+      <p>Elegant fashion and classy details.</p>
+    </div>
+
+    <div class="card">
+      <img src="outfit4.jpg" alt="Concert outfit">
+      <h3>💗 Stage Style</h3>
+      <p>Concert-inspired fashion and sparkle.</p>
+    </div>
+
+    <div class="card">
+      <img src="outfit5.jpg" alt="Summer outfit">
+      <h3>🌷 Summer Girl</h3>
+      <p>Fresh summer fashion inspiration.</p>
+    </div>
+
+    <div class="card">
+      <img src="outfit6.jpg" alt="Cute outfit">
+      <h3>🩰 Coquette Style</h3>
+      <p>Bows, ribbons and dreamy details.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  ♡ WONYOUNG PINK WORLD ♡
+  <br>
+  A FAN-MADE WEBSITE INSPIRED BY JANG WONYOUNG & IVE
+  <br>
+  Made with love and pink glitter 🎀
+</footer>
+
+</body>
+</html>
